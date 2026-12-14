@@ -25,7 +25,6 @@ task-management-system/
 ├── controllers/taskController.js
 ├── routes/taskRoutes.js
 ├── middleware/errorMiddleware.js
-├── screenshots/
 ├── postman/
 ├── server.js
 ├── .env.example
@@ -35,7 +34,7 @@ task-management-system/
 
 ## Setup
 ```bash
-git clone https://github.com/<your-username>/task-management-system.git
+git clone https://github.com/rakshitha120107/task-management-system.git
 cd task-management-system
 npm install
 cp .env.example .env     # Windows PowerShell: copy .env.example .env
@@ -110,20 +109,28 @@ Examples: `/api/tasks?status=Pending`, `/api/tasks?priority=High`, `/api/tasks?s
 The exported collection is in `postman/Task-Management-API.postman_collection.json`.
 
 ### Server status (200)
-![Server status](screenshots/01-server-status-200.png)
+![Server status](<Screenshot 2026-12-14 104647.png>)
 
 ### Create task (201)
-![Create task](screenshots/02-create-task-201.png)
+![Create task](<Screenshot 2026-12-14 104834.png>)
+
+### Get all tasks (200)
+![Get all tasks](<Screenshot 2026-12-14 134652.png>)
+
+### Task summary (200)
+![Task summary](<Screenshot 2026-12-14 110402.png>)
 
 ### Error: invalid ID on update (400)
-![Invalid ID on PATCH](screenshots/03-error-patch-invalid-id-400.png)
+![Invalid ID on PATCH](<Screenshot 2026-12-14 105004.png>)
 
 ### Error: invalid ID on delete (400)
-![Invalid ID on DELETE](screenshots/04-error-delete-invalid-id-400.png)
+![Invalid ID on DELETE](<Screenshot 2026-12-14 105102.png>)
+
+
+### Live API test on Render (201)
+![Live API test](<Screenshot 2026-12-14 134549.png>)
 
 ## Deployment
 - Database: MongoDB Atlas
 - Backend: Render (build command `npm install`, start command `npm start`, `MONGO_URI` set as an environment variable)
 
-## AI Usage Note
-AI (Claude) was used for help with project structure, code generation and debugging. I have reviewed the code and can explain every part of it.
