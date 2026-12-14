@@ -109,26 +109,33 @@ Examples: `/api/tasks?status=Pending`, `/api/tasks?priority=High`, `/api/tasks?s
 The exported collection is in `postman/Task-Management-API.postman_collection.json`.
 
 ### Server status (200)
-![Server status](<Screenshot 2026-12-14 104647.png>)
+<img width="1606" height="996" alt="Screenshot 2026-12-14 104647" src="https://github.com/user-attachments/assets/5cf66ccd-6d9e-4e5b-8955-10e24fce5aa2" />
+
 
 ### Create task (201)
-![Create task](<Screenshot 2026-12-14 104834.png>)
+<img width="1587" height="990" alt="Screenshot 2026-12-14 104834" src="https://github.com/user-attachments/assets/935990ca-29bc-41ee-885f-c02a992ce2fe" />
+
 
 ### Get all tasks (200)
-![Get all tasks](<Screenshot 2026-12-14 134652.png>)
+<img width="1911" height="1142" alt="Screenshot 2026-12-14 134652" src="https://github.com/user-attachments/assets/df5a70e4-768e-4505-bbfa-1592b1a173b9" />
+
 
 ### Task summary (200)
-![Task summary](<Screenshot 2026-12-14 110402.png>)
+<img width="1598" height="997" alt="Screenshot 2026-12-14 110402" src="https://github.com/user-attachments/assets/37f8bb94-b2dd-4415-a617-15fe91b3a6f2" />
+
 
 ### Error: invalid ID on update (400)
-![Invalid ID on PATCH](<Screenshot 2026-12-14 105004.png>)
+<img width="1585" height="993" alt="Screenshot 2026-12-14 105004" src="https://github.com/user-attachments/assets/282e7d64-0a97-4c6e-8c9c-56a562d6b6aa" />
+
 
 ### Error: invalid ID on delete (400)
-![Invalid ID on DELETE](<Screenshot 2026-12-14 105102.png>)
+<img width="1582" height="1000" alt="Screenshot 2026-12-14 105102" src="https://github.com/user-attachments/assets/e4cc99ae-a681-4e18-a03f-36a4d84df844" />
+
 
 
 ### Live API test on Render (201)
-![Live API test](<Screenshot 2026-12-14 134549.png>)
+<img width="1912" height="1131" alt="Screenshot 2026-12-14 134549" src="https://github.com/user-attachments/assets/bea98f57-097d-4c51-82ef-7e7f660241c2" />
+
 
 ## Deployment
 - Database: MongoDB Atlas
